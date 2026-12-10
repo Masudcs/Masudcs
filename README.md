@@ -49,9 +49,9 @@ I enjoy designing modular architectures, building reusable components, optimizin
 
 ### 🤝 Connect With Me
 
-- 💼 LinkedIn: [Connect with me](YOUR_LINKEDIN_URL)
-- 💻 GitHub: [My GitHub](https://github.com/YOUR_GITHUB_USERNAME)
-- 📧 Email: masud.pust16@gmail.com
+- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/md-masud-rana-713558228/)
+- 💻 GitHub: [My GitHub](https://github.com/Masudcs/Masudcs)
+- 📧 Email: [Gmail](masud.pust16@gmail.com)
 
 ---
 
