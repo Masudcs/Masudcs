@@ -1,44 +1,61 @@
-## Hi, I'm Masud 👋
+# Hi, I'm Masud Rana 👋
 
-Senior-Track iOS Software Engineer | SwiftUI • UIKit • Modular Architecture (Tuist / SPM)
-I am an iOS Software Engineer with 4+ years of experience building secure, scalable, and accessible enterprise iOS applications. Most recently, I contributed to Apple’s internal retail applications deployed across 35,000+ devices (as an Independent Contractor via Softzino Technologies), focusing on modular Tuist/SPM architecture, Swift Concurrency, Observation (@Observable), and enterprise security.
+### iOS Software Engineer | SwiftUI | UIKit | Swift
 
-## 🚀 Enterprise Highlights
+I'm an **iOS Software Engineer with 4+ years of experience** building scalable, secure, and high-performance iOS applications using SwiftUI and UIKit.
 
-• Scale & Architecture: Built and maintained modular enterprise apps (9 to 15+ feature modules) using Tuist and Swift Package Manager (SPM).
-• Shared Core & Design Systems: Authored a shared SwiftUI design-system and networking SPM package (25+ reusable components, certificate-pinned networking, and type-safe navigation) adopted across all feature modules.
-• Modern State & Navigation: Led the migration of 50+ files from Combine to Swift Observation (@Observable) and async/await, and engineered a custom NavigationStack router supporting 32 typed destinations.
-• Enterprise Security: Implemented TLS certificate pinning, OAuth 2.0 SSO, and jailbreak detection to protect sensitive internal retail data.
-• Accessibility & Quality: Delivered VoiceOver and Dynamic Type support across 150+ files alongside 250+ unit and UI tests (XCTest / Swift Testing).
+Currently, I've contributed to **Apple's internal enterprise retail application**, used across **35,000+ devices**, as an Independent Contractor through Softzino Technologies.
 
-## 📱 Featured iOS Projects
+I enjoy designing modular architectures, building reusable components, optimizing app performance, and developing seamless user experiences.
 
+---
 
-## Project	Description	Tech Stack
-# Talkora
-	Modular messaging app (iOS 17+) featuring chats, groups, calls, stories, payments, and OTP/app-lock security. Built as a 14-module Tuist project (~25K LOC) with swappable backends and 370+ unit/UI tests.	SwiftUI Observation Tuist Moya Alamofire XCTest
-# SwiftSpree
-	Full-featured e-commerce iOS app spanning 17 feature areas—including voice/visual/barcode search, AR product previews, seller analytics, biometric auth, and deep linking.	SwiftUI ARKit RealityKit Charts MapKit App Intents
-# RidingApps
-	Ride-hailing app with fare negotiation, live trip tracking, in-trip chat, wallet payments, SOS safety, Bengali localization, and 130 Swift Testing unit tests.	SwiftUI MapKit CoreLocation Keychain Swift Testing
-# AI ChatBox
-	Native iOS chat app powered by on-device AI via Apple’s Foundation Models, persistent SwiftData history with in-memory fallback, and multi-environment build configs.	SwiftUI Foundation Models SwiftData MVVM
+### 🚀 What I Do
 
+- 📱 Develop native iOS applications using **SwiftUI and UIKit**.
+- 🏗️ Design modular architectures using **Tuist, SPM, MVVM, and Clean Architecture**.
+- ⚡ Build asynchronous applications using **Swift Concurrency, Combine, and Swift Observation**.
+- 🔐 Implement secure networking with **TLS Certificate Pinning, OAuth 2.0, and Keychain**.
+- 🛡️ Implement jailbreak detection and enterprise application security.
+- 🌍 Build localized and accessible applications with **VoiceOver and Dynamic Type**.
+- 🧪 Write maintainable unit and UI tests using **XCTest, Swift Testing, and XCUITest**.
 
-## 🛠 Tech Stack
+### 🛠️ Tech Stack
 
-• Languages: Swift, C++, Python, Java, SQL
-• UI & Frameworks: SwiftUI, UIKit (interop), Observation (@Observable), Combine, RxSwift, ARKit, RealityKit, MapKit, CoreLocation, AVFoundation
-• Architecture & Modularization: MVVM, Clean Architecture, SOLID, Protocol-Oriented Programming, Tuist, Swift Package Manager (SPM)
-• Data & Persistence: SwiftData, Core Data, Keychain, Kingfisher
-• Networking & Security: Swift Concurrency (async/await), URLSession, Alamofire, Moya, TLS Certificate Pinning, OAuth 2.0 / OIDC
-• Testing & Tooling: XCTest, Swift Testing, XCUITest, Xcode, Instruments, Git/GitHub, Postman
+**Languages & Frameworks**
 
-## 🤝 Connect With Me
+`Swift` `SwiftUI` `UIKit` `Combine` `Swift Concurrency` `Observation`
 
-• 💼 LinkedIn: https://www.linkedin.com/in/md-masud-rana-713558228/
-• 📧 Email: masud.pust16@gmail.com
-• 🌐 Portfolio: masudcs.github.io
+**Architecture & Design**
+
+`MVVM` `Clean Architecture` `SOLID` `Dependency Injection` `Tuist` `Swift Package Manager`
+
+**Networking & Persistence**
+
+`URLSession` `Moya` `Alamofire` `REST API` `Core Data` `SwiftData` `Keychain`
+
+**Tools & Testing**
+
+`Xcode` `Git` `GitHub` `Postman` `Instruments` `XCTest` `Swift Testing` `XCUITest`
+
+### 💻 Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| **Talkora** | Modular SwiftUI messaging application with chats, groups, channels, calls, stories, and OTP authentication. | SwiftUI, Tuist, Observation, Moya |
+| **SwiftSpree** | E-commerce application with voice, visual and barcode search, shopping cart, loyalty, and seller dashboard. | SwiftUI, Charts, ARKit, RealityKit |
+| **RidingApps** | Ride-hailing application with fare negotiation, live trip tracking, wallet payments, and SOS features. | SwiftUI, MapKit, CoreLocation, Keychain |
+| **AI ChatBox** | Native AI chat application powered by Apple's on-device Foundation Models. | SwiftUI, Foundation Models, SwiftData |
+
+### 🤝 Connect With Me
+
+- 💼 LinkedIn: [Connect with me](YOUR_LINKEDIN_URL)
+- 💻 GitHub: [My GitHub](https://github.com/YOUR_GITHUB_USERNAME)
+- 📧 Email: masud.pust16@gmail.com
+
+---
+
+⭐ *Always learning, building, and exploring new possibilities in iOS development.*
 
 <!--
 **Masudcs/Masudcs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
